@@ -5,3 +5,4 @@
 
 ## ArcPro API references
 * https://pro.arcgis.com/en/pro-app/latest/sdk/api-reference/topic1.html
+* https://marketplace.visualstudio.com/items?itemName=Esri.ArcGISProSDKTemplates
