@@ -1,1 +1,3 @@
-Welcome to the GSC-Bedrock-Data-Model-and-Tools wiki!
+# Development
+
+[Notes](https://github.com/NRCan/GSC-Bedrock-Data-Model-and-Tools/wiki/Developement-notes)
