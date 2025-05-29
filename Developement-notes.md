@@ -9,3 +9,13 @@
 
 ## Samples
 * https://github.com/Esri/arcgis-pro-sdk-community-samples/tree/master 
+
+# Coding notes
+
+## Localization
+For french/english terms, there is a small fix needed to be applied to XAML for them to work.
+https://stackoverflow.com/questions/9773610/staticextension-value-cannot-be-resolved
+
+## Template styling
+Having a style xaml meant for templating all the other xaml, does have a lot of convenience, but it seems like any margins defined in this main style file aren't applied. Margins needs to be defined within the original view xaml files.
+
