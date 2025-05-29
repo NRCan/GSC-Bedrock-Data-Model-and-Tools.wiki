@@ -10,6 +10,9 @@
 ## Samples
 * https://github.com/Esri/arcgis-pro-sdk-community-samples/tree/master 
 
+## Icons
+* https://github.com/Esri/arcgis-pro-sdk/wiki/DAML-ID-Reference-Icons
+
 # Coding notes
 
 ## Localization
