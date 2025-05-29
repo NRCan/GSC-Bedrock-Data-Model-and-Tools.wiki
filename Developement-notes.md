@@ -13,7 +13,7 @@
 # Coding notes
 
 ## Localization
-For french/english terms, there is a small fix needed to be applied to the resources files, for them to work.
+For french/english terms, there is a small fix needed to be applied to the resources files, for them to work. Else it crashes indicating an error with x:static.
 https://stackoverflow.com/questions/9773610/staticextension-value-cannot-be-resolved
 
 ## Template styling
