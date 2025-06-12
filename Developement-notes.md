@@ -7,6 +7,9 @@
 * https://pro.arcgis.com/en/pro-app/latest/sdk/api-reference/topic1.html
 * https://marketplace.visualstudio.com/items?itemName=Esri.ArcGISProSDKTemplates
 
+## TypeID reference list
+* https://github.com/Esri/arcgis-pro-sdk/wiki/ArcGIS-Pro-TypeID-Reference
+
 ## Samples
 * https://github.com/Esri/arcgis-pro-sdk-community-samples/tree/master 
 
