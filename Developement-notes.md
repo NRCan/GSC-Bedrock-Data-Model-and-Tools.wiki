@@ -13,6 +13,9 @@
 ## Samples
 * https://github.com/Esri/arcgis-pro-sdk-community-samples/tree/master 
 
+## Snippets
+* https://github.com/Esri/arcgis-pro-sdk/wiki/ProSnippets-Geometry
+
 ## Icons
 * https://github.com/Esri/arcgis-pro-sdk/wiki/DAML-ID-Reference-Icons
 
