@@ -1,4 +1,4 @@
-# Useful links
+# USEFUL LINKS
 
 ## ArcPro NuGet
 * https://github.com/Esri/arcgis-pro-sdk/wiki/ProGuide-ArcGIS-Pro-Extensions-NuGet
@@ -19,7 +19,7 @@
 ## Icons
 * https://github.com/Esri/arcgis-pro-sdk/wiki/DAML-ID-Reference-Icons
 
-# Coding notes
+# LIMITATIONS AND NOTES
 
 ## Localization
 For french/english terms, there is a small fix needed to be applied to the resources files, for them to work. Else it crashes indicating an error with x:static.
@@ -28,3 +28,5 @@ https://stackoverflow.com/questions/9773610/staticextension-value-cannot-be-reso
 ## Template styling
 Having a style xaml meant for templating all the other xaml, does have a lot of convenience, but it seems like any margins defined in this main style file aren't applied. Margins needs to be defined within the original view xaml files.
 
+## Unknown spatial reference in XML workspace
+https://community.esri.com/t5/arcgis-pro-questions/unable-to-define-projection-on-undefined/td-p/1622501
