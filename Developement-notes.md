@@ -14,7 +14,8 @@
 * https://github.com/Esri/arcgis-pro-sdk-community-samples/tree/master 
 
 ## Snippets
-* https://github.com/Esri/arcgis-pro-sdk/wiki/ProSnippets-Geometry
+* [Geometry](https://github.com/Esri/arcgis-pro-sdk/wiki/ProSnippets-Geometry)
+* [File geodatabase](https://github.com/Esri/arcgis-pro-sdk/wiki/ProSnippets-Geodatabase)
 
 ## Icons
 * https://github.com/Esri/arcgis-pro-sdk/wiki/DAML-ID-Reference-Icons
