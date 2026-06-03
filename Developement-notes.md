@@ -1,5 +1,9 @@
 # USEFUL LINKS
 
+## Documentation
+* GSC Symbol standard: https://doi.org/10.4095/327025
+* Bedrock database model and user guide publication: https://doi.org/10.4095/314673
+
 ## ArcPro NuGet
 * https://github.com/Esri/arcgis-pro-sdk/wiki/ProGuide-ArcGIS-Pro-Extensions-NuGet
 
