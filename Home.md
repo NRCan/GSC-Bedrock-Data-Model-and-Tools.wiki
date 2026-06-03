@@ -7,4 +7,4 @@
 * Version 1: Was built with Model Builder in ArcGIS 9.X
 * Version 2: Was built with custom Python tools in ArcGIS 9.X.
 * Version 3: Was built in C# with .net Framework in ArcGIS 10.X.
-* Version 4: Will be built in C# with .net Framework in ArcGIS pro 3.5.
+* Version 4: Will be built in C# with .net Framework in ArcGIS Pro 3.5.
